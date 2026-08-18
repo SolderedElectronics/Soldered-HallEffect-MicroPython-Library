@@ -1,0 +1,30 @@
+{
+    "urls": [
+        [
+            "HallEffect.py",
+            "github:SolderedElectronics/Soldered-HallEffect-MicroPython-Library/HallEffect.py"
+        ],
+        [
+            "Examples/HallEffect-analogNative.py",
+            "github:SolderedElectronics/Soldered-HallEffect-MicroPython-Library/Examples/HallEffect-analogNative.py"
+        ],
+        [
+            "Examples/HallEffect-analogQwiic.py",
+            "github:SolderedElectronics/Soldered-HallEffect-MicroPython-Library/Examples/HallEffect-analogQwiic.py"
+        ],
+        [
+            "Examples/HallEffect-digitalNative.py",
+            "github:SolderedElectronics/Soldered-HallEffect-MicroPython-Library/Examples/HallEffect-digitalNative.py"
+        ],
+        [
+            "Examples/HallEffect-digitalQwiic.py",
+            "github:SolderedElectronics/Soldered-HallEffect-MicroPython-Library/Examples/HallEffect-digitalQwiic.py"
+        ],
+        [
+            "Qwiic.py",
+            "github:SolderedElectronics/Soldered-HallEffect-MicroPython-Library/Qwiic.py"
+        ]
+    ],
+    "deps": [],
+    "version": "0.2"
+}
